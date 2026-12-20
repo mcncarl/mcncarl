@@ -8,13 +8,13 @@ I’m a founder, AI creator and law student based in Shenzhen. I started Yu Hack
 
 ## What I’m building · 在做的产品
 
-### [SocialBatchAPI](https://socialbatchapi.com) · 社媒数据
+### [SocialBatchAPI](https://socialbatchapi.com/s/github-en) · 社媒数据
 
 Read public posts, profiles and comments across 16 social platforms through a REST API or MCP. Python and JavaScript clients are available in the [SDK repository](https://github.com/mcncarl/socialbatchapi).
 
 用一套接口读取小红书、抖音、公众号、TikTok、YouTube、X 等 16 个平台的公开数据。可以直接调用 API，也可以把 MCP 接入 Claude Code 或 Codex。
 
-[中文官网](https://socialbatchapi.com/zh) · [API](https://socialbatchapi.com/docs/api) · [MCP](https://socialbatchapi.com/docs/mcp) · [CLI](https://socialbatchapi.com/docs/cli)
+[中文官网](https://socialbatchapi.com/s/github) · [API](https://socialbatchapi.com/docs/api) · [MCP](https://socialbatchapi.com/docs/mcp) · [CLI](https://socialbatchapi.com/docs/cli)
 
 ### [Yichen Research](https://github.com/mcncarl/yichen-research-skill) · 社媒调研
 
