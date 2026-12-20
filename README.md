@@ -1,36 +1,45 @@
-# Yichen / 逸尘
+# Yichen 逸尘
 
-**Serial entrepreneur, AI content creator, and third-year law student based in Shenzhen. Born in 2006.**
+[Website · 个人网站](https://yichen.ai/) · [About · 关于我](https://yichen.ai/about/) · [X](https://x.com/gengdaJ) · [YouTube](https://www.youtube.com/@yichenai) · [抖音](https://v.douyin.com/diF63UgPZtI) · [小红书](https://xhslink.com/m/3eiF47bau17)
 
-I am Yichen, founder of Yu Hackathon (渝客松) and an AI content creator on X, YouTube, Douyin, and Xiaohongshu. I currently work on go-global products, GTM, and DTC, while building developer APIs, open-source infrastructure, and practical workflows for AI agents.
+I’m a founder, AI creator and law student based in Shenzhen. I started Yu Hackathon and build tools for social media research and shared AI memory.
 
-我是逸尘，06 年出生的连续创业者、AI 自媒体博主，法学专业大三在读，也是渝客松发起人。深耕 X、YouTube、抖音和小红书等平台，目前 base 深圳，在做出海产品、GTM 与 DTC，同时持续构建面向 AI Agent 的数据接口、工作流与开源基础设施。
+我是逸尘，06 年出生，现居深圳，法学专业大三在读。我做出海产品和海外市场拓展，分享 AI 工具的实战经验，也是[渝客松](https://yichen.ai/projects/yukesong/)的发起人。我希望 Agent 做调研时能给出原始出处，换工具后也记得上次的决定。
 
-个人介绍、产品、服务与联系方式以 **[yichen.ai](https://yichen.ai/)** 为准。See my [About page](https://yichen.ai/about/) for current information.
+## What I’m building · 在做的产品
 
-## Building / 正在做
+### [SocialBatchAPI](https://socialbatchapi.com) · 社媒数据
 
-**[SocialBatchAPI](https://socialbatchapi.com)** ([中文官网](https://socialbatchapi.com/zh) · [MCP Docs](https://socialbatchapi.com/docs/mcp) · [SDKs & Skill](https://github.com/mcncarl/socialbatchapi)) — Read-only REST API and Streamable HTTP MCP server for public data across 16 global and Chinese social platforms (TikTok, Instagram, YouTube, X, Reddit, LinkedIn, Threads, Facebook, Douyin, Xiaohongshu, Bilibili, Weibo, WeChat Official Account & Channels, Kuaishou, Zhihu). Connect Claude Code, Codex, or Antigravity to batch-fetch public posts, creator profiles, comments, keyword search results, and video transcripts in one unified JSON or Markdown schema.
+Read public posts, profiles and comments across 16 social platforms through a REST API or MCP. Python and JavaScript clients are available in the [SDK repository](https://github.com/mcncarl/socialbatchapi).
 
-面向 AI Agent 的 16 平台公开社媒数据只读 REST API 与 MCP 服务。把 **[SocialBatchAPI](https://socialbatchapi.com/zh)** 接入 Claude Code、Codex 或 Antigravity，即可批量读取小红书、抖音、公众号、TikTok、YouTube、X 等 16 个海内外平台的公开帖子、创作者主页、评论、关键词搜索与视频文字稿。
+用一套接口读取小红书、抖音、公众号、TikTok、YouTube、X 等 16 个平台的公开数据。可以直接调用 API，也可以把 MCP 接入 Claude Code 或 Codex。
 
-## Selected open-source work
+[中文官网](https://socialbatchapi.com/zh) · [API](https://socialbatchapi.com/docs/api) · [MCP](https://socialbatchapi.com/docs/mcp) · [CLI](https://socialbatchapi.com/docs/cli)
 
-- **[yichen-skills](https://github.com/mcncarl/yichen-skills)** — Practical Agent Skills suite for Claude Code, Codex, and Antigravity across web research, X/WeChat workflows, local data vaults, ASR, and 3D production.
-- **[socialbatchapi](https://github.com/mcncarl/socialbatchapi)** — Official Python & JavaScript SDKs, MCP server configs, and Agent Skill for [SocialBatchAPI](https://socialbatchapi.com).
-- **[Agent Memory Vault](https://github.com/mcncarl/agent-memory-vault)** — Markdown-first shared long-term memory system for Claude Code, Codex, and Antigravity with SQLite, vector search, write gates, and auditability.
-- **[agent-desktop-router](https://github.com/mcncarl/agent-desktop-router)** — Three-tier macOS desktop & browser routing layer with deterministic `PreToolUse` hooks and CoreGraphics safety guards.
-- **[BeanScribe (豆记)](https://github.com/mcncarl/beanscribe)** — Self-hosted Feishu web integration and transcription pipeline for Soundcore D3200 voice recorders.
-- **[Ailu](https://github.com/mcncarl/ailu)** *(Archived)* — Local Agent chat and multi-platform content publishing studio for Obsidian.
+### [Yichen Research](https://github.com/mcncarl/yichen-research-skill) · 社媒调研
 
-## Focus
+Give the agent a question, links or a CSV. It turns posts and comments into a report with links back to the originals.
 
-- Multi-agent infrastructure, long-term memory, and safe computer-use routing
-- Go-global AI product building, developer APIs, MCP servers, GTM, and creator workflows
+比如想知道用户为什么退订一款产品，可以让 Agent 归纳评论中反复出现的原因，再点回原帖核对上下文。
 
-## Find me / 联系我
+[中文说明](https://github.com/mcncarl/yichen-research-skill/blob/main/README.zh-CN.md) · [Sample report · 报告示例](https://socialbatchapi.com/guides/tiktok-comment-report)
 
-- [个人网站 / Website — yichen.ai](https://yichen.ai/)
-- [关于我 / About](https://yichen.ai/about/)
-- [X](https://x.com/gengdaJ) · [YouTube](https://www.youtube.com/@yichenai) · [抖音](https://v.douyin.com/diF63UgPZtI) · [小红书](https://xhslink.com/m/3eiF47bau17)
-- 微信 / WeChat：`yichen10801`；备用 / Backup：`yichen365ai`
+### [Mote](https://github.com/mcncarl/Mote) · 跨工具项目记忆
+
+Mote keeps decisions, preferences and progress in local Markdown files shared by Claude Code, Codex and Antigravity.
+
+在 Codex 里定下的项目方案，切到 Claude Code 也能接着用。记忆保存在本地，可以直接查看和修改。
+
+## More projects · 更多项目
+
+| Project | What it does | 用途 |
+| --- | --- | --- |
+| [yichen-skills](https://github.com/mcncarl/yichen-skills) | Research, transcription and publishing tools for creators | [ChatGPT 网页调研与代码协作](https://github.com/mcncarl/yichen-skills/tree/main/yichen-chatgpt)、音视频转写、内容归档和 X 长文草稿上传 |
+| [agent-desktop-router](https://github.com/mcncarl/agent-desktop-router) | Routes macOS tasks to APIs, browsers or desktop controls | 帮 Agent 选择原生接口、浏览器或桌面操作 |
+| [BeanScribe · 豆记](https://github.com/mcncarl/beanscribe) | Connects a Soundcore D3200 recorder to Feishu | 在飞书里看实时字幕、搜索录音、生成文档 |
+
+## Get in touch · 联系我
+
+[About & contact · 个人介绍与合作](https://yichen.ai/about/)  
+
+微信 / WeChat `yichen10801` · 备用 / Backup `yichen365ai`
