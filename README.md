@@ -18,9 +18,9 @@ Read public posts, profiles and comments across 16 social platforms through a RE
 
 ### [Yichen Research](https://github.com/mcncarl/yichen-research-skill) · 社媒调研
 
-Give the agent a question, links or a CSV. It turns posts and comments into a report with links back to the originals.
+Give the agent a question, links or a CSV. It turns posts and comments into a report with links back to the originals. It can also save public articles and posts as Markdown.
 
-比如想知道用户为什么退订一款产品，可以让 Agent 归纳评论中反复出现的原因，再点回原帖核对上下文。
+比如想知道用户为什么退订一款产品，可以让 Agent 归纳评论中反复出现的原因，再点回原帖核对上下文。公众号、X 等公开链接也能连图带视频存到本地。
 
 [中文说明](https://github.com/mcncarl/yichen-research-skill/blob/main/README.zh-CN.md) · [Sample report · 报告示例](https://socialbatchapi.com/guides/tiktok-comment-report)
 
@@ -34,7 +34,7 @@ Mote keeps decisions, preferences and progress in local Markdown files shared by
 
 | Project | What it does | 用途 |
 | --- | --- | --- |
-| [yichen-skills](https://github.com/mcncarl/yichen-skills) | Research, transcription and publishing tools for creators | 公开搜索、音视频转写、内容归档和 X 长文草稿上传 |
+| [yichen-skills](https://github.com/mcncarl/yichen-skills) | Local chat search, transcription and publishing tools for creators | 查询本地聊天、转写音视频、阅读公众号文章、上传 X 长文草稿 |
 | [agent-desktop-router](https://github.com/mcncarl/agent-desktop-router) | Routes macOS tasks to APIs, browsers or desktop controls | 帮 Agent 选择原生接口、浏览器或桌面操作 |
 | [BeanScribe · 豆记](https://github.com/mcncarl/beanscribe) | Connects a Soundcore D3200 recorder to Feishu | 在飞书里看实时字幕、搜索录音、生成文档 |
 
