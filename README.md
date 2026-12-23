@@ -16,11 +16,11 @@ Read public posts, profiles and comments across 16 social platforms through a RE
 
 [中文官网](https://socialbatchapi.com/s/github) · [API](https://socialbatchapi.com/docs/api) · [MCP](https://socialbatchapi.com/docs/mcp) · [CLI](https://socialbatchapi.com/docs/cli)
 
-### [Yichen Research](https://github.com/mcncarl/yichen-research-skill) · 社媒调研
+### [Yichen Research](https://github.com/mcncarl/yichen-research-skill) · 调研 Skill
 
-Give the agent a question, links or a CSV. It turns posts and comments into a report with links back to the originals. It can also save public articles and posts as Markdown.
+An open-source research Skill for Claude Code and Codex. Give it a topic, a brand, a company or an account. It finds real posts and comments on 16 social platforms, looks up market data such as competitor prices, financial reports and industry reports, and writes a research report with links to the original posts. You can use it to look for business opportunities, research an investment, get the background on a product or see how people feel about a brand.
 
-比如想知道用户为什么退订一款产品，可以让 Agent 归纳评论中反复出现的原因，再点回原帖核对上下文。公众号、X 等公开链接也能连图带视频存到本地。
+一个开源的调研 Skill，装在 Claude Code、Codex 里用。你给它一个话题、品牌、公司或者账号，它会去小红书、抖音、公众号、TikTok、Reddit 等 16 个平台找真实的帖子和评论，再查竞品价格、公司财报、行业报告这些市场数据，写成一份带原文链接的调研报告。找商业机会、做投资研究、了解一个产品的背景、看品牌舆情，都能用它。
 
 [中文说明](https://github.com/mcncarl/yichen-research-skill/blob/main/README.zh-CN.md) · [Sample report · 报告示例](https://socialbatchapi.com/guides/tiktok-comment-report)
 
