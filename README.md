@@ -34,7 +34,7 @@ Mote keeps decisions, preferences and progress in local Markdown files shared by
 
 | Project | What it does | 用途 |
 | --- | --- | --- |
-| [yichen-skills](https://github.com/mcncarl/yichen-skills) | Research, transcription and publishing tools for creators | [ChatGPT 网页调研与代码协作](https://github.com/mcncarl/yichen-skills/tree/main/yichen-chatgpt)、音视频转写、内容归档和 X 长文草稿上传 |
+| [yichen-skills](https://github.com/mcncarl/yichen-skills) | Research, transcription and publishing tools for creators | 公开搜索、音视频转写、内容归档和 X 长文草稿上传 |
 | [agent-desktop-router](https://github.com/mcncarl/agent-desktop-router) | Routes macOS tasks to APIs, browsers or desktop controls | 帮 Agent 选择原生接口、浏览器或桌面操作 |
 | [BeanScribe · 豆记](https://github.com/mcncarl/beanscribe) | Connects a Soundcore D3200 recorder to Feishu | 在飞书里看实时字幕、搜索录音、生成文档 |
 
