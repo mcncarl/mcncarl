@@ -35,6 +35,8 @@ Mote keeps decisions, preferences and progress in local Markdown files shared by
 | Project | What it does | 用途 |
 | --- | --- | --- |
 | [yichen-skills](https://github.com/mcncarl/yichen-skills) | Local chat search, transcription and publishing tools for creators | 查询本地聊天、转写音视频、阅读公众号文章、上传 X 长文草稿 |
+| [yichen-content-archive](https://github.com/mcncarl/yichen-content-archive) | Saves Douyin and Xiaohongshu favorites and X bookmarks in a local library | 把抖音、小红书收藏和 X 书签存成自己的资料库，以后能搜能总结 |
+| [yichen-wechat-reader](https://github.com/mcncarl/yichen-wechat-reader) | Reads one public WeChat article and saves it as Markdown | 读一篇公众号文章，按需存成 Markdown 和配图 |
 | [agent-desktop-router](https://github.com/mcncarl/agent-desktop-router) | Routes macOS tasks to APIs, browsers or desktop controls | 帮 Agent 选择原生接口、浏览器或桌面操作 |
 | [BeanScribe · 豆记](https://github.com/mcncarl/beanscribe) | Connects a Soundcore D3200 recorder to Feishu | 在飞书里看实时字幕、搜索录音、生成文档 |
 
